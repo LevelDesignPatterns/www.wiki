@@ -1,4 +1,4 @@
-!()[https://upload.wikimedia.org/wikipedia/en/b/bb/HalfLife2_City17_TrainStationSquare.jpg]
+![](https://upload.wikimedia.org/wikipedia/en/b/bb/HalfLife2_City17_TrainStationSquare.jpg)
 
 ## Description
 
