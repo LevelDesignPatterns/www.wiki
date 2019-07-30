@@ -1,0 +1,1 @@
+Level Design Patterns is an output from the Students and Staff On Game Level Design 2nd Year Module of the Games Tech BSc and UWE Bristol in the UK.
